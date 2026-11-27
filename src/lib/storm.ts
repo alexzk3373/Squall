@@ -185,7 +185,7 @@ export function knotsToMph(kt: number): number {
 
 export function formatClock(iso: string, timeZone: string): string {
   const d = new Date(iso)
-  if (Number.isNaN(d.getTime())) return "\u2014"
+  if (Number.isNaN(d.getTime())) return "—"
   return new Intl.DateTimeFormat("en-US", { timeZone, hour: "numeric", minute: "2-digit" }).format(d)
 }
 
